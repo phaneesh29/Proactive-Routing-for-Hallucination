@@ -1,0 +1,8 @@
+{
+  "num_examples": 208,
+  "high_confidence": 80,
+  "low_confidence": 69,
+  "medium_confidence": 59,
+  "hidden_dim": 960,
+  "embed_dim": 384
+}

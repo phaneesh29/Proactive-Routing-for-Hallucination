@@ -1,0 +1,10 @@
+{
+  "model": "SmolLM2-1.7B-Instruct",
+  "num_examples": 836,
+  "high_confidence": 320,
+  "low_confidence": 280,
+  "medium_confidence": 236,
+  "hidden_dim": 2048,
+  "embed_dim": 384,
+  "parameters": "1.7B"
+}

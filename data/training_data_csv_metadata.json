@@ -1,0 +1,17 @@
+{
+  "source": "smollm_360m_confidence_results_20251113_123445.csv",
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "reference_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hidden_dim": 960,
+  "embed_dim": 384,
+  "total_examples": 200,
+  "train_examples": 160,
+  "test_examples": 40,
+  "label_type": "similarity_score",
+  "label_stats": {
+    "mean": 0.7067053075134754,
+    "std": 0.12612004615663663,
+    "min": 0.072940319776535,
+    "max": 0.8971105813980103
+  }
+}
